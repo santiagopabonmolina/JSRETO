@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Ajedrez</title>
+</head>
+<body>
+    <header>
+        <h1>Caballo de Ajedrez</h1>
+    </header>
+    <main>
+        <label for="fila">Fila:</label>
+        <input type="text" id="fila" placeholder="Fila (1-8)">
+        <label for="columna">Columna:</label>
+        <input type="text" id="columna" placeholder="Columna (1-8)">
+
+        <button id="calcular" type="button">Calcular Movimientos</button>
+
+
+        <div class="resultado">
+            <p>El caballo puede saltar de 1 1 a:</p>
+            <div id="resultado"></div>
+        </div>
+
+
+
+
+    </main>
+    <script src="script.js" defer></script>
+</body>
+</html>
